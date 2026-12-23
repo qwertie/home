@@ -7,6 +7,9 @@ layout: home
 
 ### My open source work ###
 
+- [Hydral](https://hydral.loyc.net): lets you write a React UI once and run it almost anywhere (HTML, Material UI, "3D", React Native, terminals).
+- [Strataq](https://github.com/qwertie/Strataq): runs large mixture-of-experts AI models on consumer graphics cards, with several conversations at once.
+- AI agent tools: [agentic-react-chat](https://qwertie.github.io/agentic-react-chat/) for building agent chat interfaces, and [Branch Review Studio](https://github.com/qwertie/branch-review-studio), a VS Code extension for reviewing code with AI agents.
 - [Loyc](http://loyc.net): a collection of ideas and projects for programming language interoperability standards, including [Loyc trees](http://loyc.net/loyc-trees) and [LES](http://loyc.net/les).
 - TypeScript/JS libraries: [fast & feature-rich B+trees](https://www.npmjs.com/package/sorted-btree), [Reactive tree-tables](https://qwertie.github.io/rx-datatable/), [Testpack](https://www.npmjs.com/package/testpack-cli), ...
 - [Loyc Core Libraries](http://core.loyc.net): general-purpose C# libraries with the theme of "things that should be built into the .NET framework, but aren’t". See also: [Doxygen reference](http://ecsharp.net/doc/code/), [Graphing Calculator](https://github.com/qwertie/GraphingCalculator), etc.
